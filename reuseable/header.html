@@ -1,0 +1,120 @@
+<!-- TOP HEADER -->
+<div class="w-full bg-black border-b shadow-sm">
+    <div class="relative max-w-[1200px] mx-auto flex items-center px-4 py-2">
+        <!-- Center promo text -->
+        <div class="absolute left-1/2 -translate-x-1/2 text-white text-xs sm:text-sm sale-text">
+            Summer Sale For All Swim Suits And Free Express Delivery - OFF 50%!
+            <a href="/index.html" class="text-white hover:underline font-semibold ml-2">ShopNow</a>
+        </div>
+
+        <!-- Right language -->
+        <div class="ml-auto flex items-center gap-1 text-sm cursor-pointer text-white">
+            <span>English</span>
+            <img src="/img/drop_down.png" alt="Dropdown" class="w-4 h-4 opacity-90 hover:opacity-100 transition" />
+        </div>
+    </div>
+</div>
+
+<!-- NAVBAR -->
+<div class="border-b bg-white">
+    <div class="max-w-[1200px] mx-auto h-16 flex items-center justify-between px-4 sm:px-6 nav-wrapper">
+        <!-- Left: Logo + Menu -->
+        <div class="flex items-center gap-10">
+            <div class="text-2xl font-bold tracking-tight">Exclusive</div>
+
+            <nav class="hidden md:flex gap-8 text-sm font-medium main-menu">
+                <a href="/index.html" class="hover:text-red-500">Home</a>
+                <a href="/contact/contact.html" class="hover:text-red-500">Contact</a>
+                <a href="/about/about.html" class="hover:text-red-500">About</a>
+                <a href="/signup-feature/signUpPage.html" class="hover:text-red-500">Sign Up</a>
+            </nav>
+        </div>
+
+        <!-- Right: Search + Icons + User -->
+        <div class="flex items-center gap-4">
+            <!-- Search box (giữ class search-box để script.js bắt được) -->
+            <div class="relative search-box hidden sm:block">
+                <input type="text" placeholder="What are you looking for?" class="w-[260px] bg-gray-100 rounded-md pl-4 pr-10 py-2 text-sm outline-none
+                 focus:ring-2 focus:ring-red-300 hover:bg-gray-200 transition" />
+                <img src="/img/glass.png" alt="search"
+                    class="w-4 h-4 absolute right-3 top-1/2 -translate-y-1/2 pointer-events-none" />
+            </div>
+
+            <!-- Wishlist + Cart -->
+            <div class="header-icons-group flex items-center gap-4">
+                <!-- Wishlist -->
+                <a class="wishlist-link" href="/wishlist/wishlist.html">
+                    <div class="relative wishlist-container">
+                        <img src="/img/Wishlist.png" alt="Wishlist" class="w-6 h-6" />
+                        <span class="wishlist-countt absolute -top-2 -right-2 min-w-[18px] h-[18px] px-1
+                     rounded-full bg-red-500 text-white text-[11px] leading-[18px] text-center">0</span>
+                    </div>
+                </a>
+
+                <!-- Cart -->
+                <a class="cart-link" href="/cart/cart.html">
+                    <div class="relative cart-container">
+                        <img src="/img/Cart1 with buy.png" alt="Cart" class="w-6 h-6" />
+                        <span class="cart-count absolute -top-2 -right-2 min-w-[18px] h-[18px] px-1
+                     rounded-full bg-red-500 text-white text-[11px] leading-[18px] text-center">0</span>
+                    </div>
+                </a>
+            </div>
+
+            <!-- User dropdown (giữ class user-container/user-dropdown để script.js dùng) -->
+            <!-- USER AVATAR + DROPDOWN -->
+            <div class="relative user-container group hidden">
+                <!-- Avatar -->
+                <img src="/img/user-icon.png" class="user-icon w-8 h-8 cursor-pointer" alt="User" />
+
+                <!-- Dropdown -->
+                <div class="user-dropdown absolute right-0 mt-3 w-56 rounded-lg border bg-white shadow-lg
+           opacity-0 invisible group-hover:opacity-100 group-hover:visible
+           transition duration-200 z-50">
+                    <a href="/account/account.html" class="flex items-center gap-3 px-4 py-3 text-sm hover:bg-gray-50">
+                        <img src="/img/user.png" class="w-4 h-4" />
+                        Manage My Account
+                    </a>
+
+                    <a href="/cart/cart.html" class="flex items-center gap-3 px-4 py-3 text-sm hover:bg-gray-50">
+                        <img src="/img/icon-mallbag.png" class="w-4 h-4" />
+                        My Order
+                    </a>
+
+                    <a href="/wishlist/wishlist.html"
+                        class="flex items-center gap-3 px-4 py-3 text-sm hover:bg-gray-50">
+                        <img src="/img/Icon-Reviews.png" class="w-4 h-4" />
+                        My Reviews
+                    </a>
+
+                    <a href="#" id="logout-btn" class="flex items-center gap-3 px-4 py-3 text-sm hover:bg-gray-50">
+                        <img src="/img/Icon-logout.png" class="w-4 h-4" />
+                        Logout
+                    </a>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</div>
+
+<!-- Tiny toggle script cho dropdown (không ảnh hưởng logic logout của bạn) -->
+<script>
+    // Toggle dropdown khi click icon
+    document.addEventListener("click", (e) => {
+        const user = document.querySelector(".user-container");
+        const dropdown = document.querySelector(".user-dropdown");
+        const icon = document.querySelector(".user-icon");
+        if (!user || !dropdown || !icon) return;
+
+        const clickedIcon = icon.contains(e.target);
+        const clickedInside = dropdown.contains(e.target);
+
+        if (clickedIcon) {
+            dropdown.classList.toggle("hidden");
+            return;
+        }
+
+        if (!clickedInside) dropdown.classList.add("hidden");
+    });
+</script>

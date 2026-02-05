@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sign Up</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <!-- HEADER (fetch) -->
+  <header>
+    <div id="header-placeholder"></div>
+  </header>
+
+  <!-- MAIN -->
+  <main>
+    <section class="w-full flex flex-col lg:flex-row mt-[60px] mb-[140px] gap-12 lg:gap-16">
+
+      <!-- LEFT IMAGE -->
+      <div class="w-full lg:flex-[6]">
+        <div class="bg-[#cfe9ea] overflow-hidden">
+          <img
+            src="/img/Side Image.png"
+            alt="signup visual"
+            class="w-full h-[360px] sm:h-[520px] lg:h-[781px] object-cover"
+          />
+        </div>
+      </div>
+
+      <!-- RIGHT FORM -->
+      <div class="w-full lg:flex-[4] flex items-center">
+        <div class="max-w-[420px] w-full mx-auto lg:mx-0 lg:mr-12">
+
+          <h1 class="text-4xl font-semibold tracking-tight">Create an account</h1>
+          <p class="mt-3 text-sm text-gray-600">Enter your details below</p>
+
+          <form class="mt-10 space-y-8">
+            <!-- Name -->
+            <div>
+              <input
+                id="signup-name"
+                type="text"
+                placeholder="Name"
+                class="w-full border-b border-gray-300 pb-2 outline-none
+                       placeholder:text-gray-400 focus:border-black"
+              />
+            </div>
+
+            <!-- Email / Phone -->
+            <div>
+              <input
+                id="signup-email"
+                type="text"
+                placeholder="Email or Phone Number"
+                class="w-full border-b border-gray-300 pb-2 outline-none
+                       placeholder:text-gray-400 focus:border-black"
+              />
+            </div>
+
+            <!-- Password -->
+            <div>
+              <input
+                id="signup-pass"
+                type="password"
+                placeholder="Password"
+                class="w-full border-b border-gray-300 pb-2 outline-none
+                       placeholder:text-gray-400 focus:border-black"
+              />
+            </div>
+
+            <!-- Buttons -->
+            <div class="pt-2 space-y-4">
+              <button
+                id="btn-signup"
+                type="submit"
+                class="w-full bg-red-500 hover:bg-red-600 transition
+                       text-white py-3 rounded-md font-medium"
+              >
+                Create Account
+              </button>
+
+              <!-- Google button -->
+              <button
+                type="button"
+                class="w-full border border-gray-300 hover:bg-gray-50 transition
+                       py-3 rounded-md font-medium flex items-center justify-center gap-3"
+              >
+                <!-- Google icon (SVG) -->
+                <svg class="w-5 h-5" viewBox="0 0 48 48" aria-hidden="true">
+                  <path fill="#FFC107" d="M43.611 20.083H42V20H24v8h11.303C33.749 32.657 29.23 36 24 36c-6.627 0-12-5.373-12-12s5.373-12 12-12c3.059 0 5.842 1.154 7.956 3.044l5.657-5.657C34.781 6.053 29.637 4 24 4 12.955 4 4 12.955 4 24s8.955 20 20 20 20-8.955 20-20c0-1.341-.138-2.651-.389-3.917z"/>
+                  <path fill="#FF3D00" d="M6.306 14.691l6.571 4.819C14.655 16.108 19.01 12 24 12c3.059 0 5.842 1.154 7.956 3.044l5.657-5.657C34.781 6.053 29.637 4 24 4 16.318 4 9.656 8.337 6.306 14.691z"/>
+                  <path fill="#4CAF50" d="M24 44c5.13 0 9.88-1.964 13.443-5.152l-6.204-5.251C29.23 36 26.718 37 24 37c-5.207 0-9.713-3.323-11.29-7.957l-6.54 5.034C9.489 40.556 16.227 44 24 44z"/>
+                  <path fill="#1976D2" d="M43.611 20.083H42V20H24v8h11.303c-.723 2.122-2.109 3.922-3.964 5.216l.003-.002 6.204 5.251C36.978 39.003 44 34 44 24c0-1.341-.138-2.651-.389-3.917z"/>
+                </svg>
+
+                Sign up with Google
+              </button>
+
+              <!-- Already have account -->
+              <p class="text-sm text-gray-600 text-center">
+                Already have account?
+                <a href="/log_in_feature/loginPage.html" class="text-black font-medium hover:underline ml-1">
+                  Log in
+                </a>
+              </p>
+            </div>
+          </form>
+
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- FOOTER (fetch) -->
+  <footer>
+    <div id="footer-placeholder"></div>
+  </footer>
+  <script src="/signup-feature/signup.js"></script>
+  <script src="/script.js"></script>
+</body>
+</html>

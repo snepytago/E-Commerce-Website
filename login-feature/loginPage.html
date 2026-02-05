@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+        <div class="" id="header-placeholder"></div>
+    </header>
+
+    <main>
+        <section class="w-full flex items-center mt-[60px] mb-[140px] ">
+            <!--left image-->
+            <div class="flex-[6]">
+                <img src="/img/Side Image.png" alt="login visual" class="flex justify-start flex-[6]" />
+            </div>
+
+            <!--right form-->
+            <div class="flex-[4] w-full lg:w-1/2">
+                <div class="max-w-[420px] mx-auto lg:mx-0 lg:mr-12">
+
+                    <h1 class="text-4xl font-semibold tracking-tight">
+                        Log in to Exclusive
+                    </h1>
+                    <p class="mt-3 text-sm text-gray-600">
+                        Enter your details below
+                    </p>
+
+                    <form class="mt-10 space-y-8">
+                        <!-- Email/Phone -->
+                        <div>
+                            <input type="text" placeholder="Email or Phone Number" class="w-full border-b border-gray-300 pb-2 outline-none
+                     placeholder:text-gray-400 focus:border-black" />
+                        </div>
+
+                        <!-- Password -->
+                        <div>
+                            <input type="password" placeholder="Password" class="w-full border-b border-gray-300 pb-2 outline-none
+                     placeholder:text-gray-400 focus:border-black" />
+                        </div>
+
+                        <!-- Actions -->
+                        <div class="flex items-center justify-between pt-2">
+                            <button type="submit" class="bg-red-500 hover:bg-red-600 transition
+                     text-white px-10 py-3 rounded-md font-medium">
+                                Log In
+                            </button>
+
+                            <a href="#" class="text-sm text-red-500 hover:underline">
+                                Forget Password?
+                            </a>
+                        </div>
+                    </form>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+
+    <footer>
+        <div class="" id="footer-placeholder"></div>
+    </footer>
+    <script src="/login-feature/login.js"></script>
+    <script src="/script.js"></script>
+</body>
+
+</html>
